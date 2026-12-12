@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+backend/.env
+backend/models/*.joblib
+backend/__pycache__
+.venv
