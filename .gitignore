@@ -5,3 +5,4 @@ backend/.env
 backend/models/*.joblib
 backend/__pycache__
 .venv
+.env.example
